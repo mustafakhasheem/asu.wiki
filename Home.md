@@ -1,4 +1,4 @@
-### ### ASU edugate!
-1. [Introduction](#introduction)
-2. [Goal](#Goal)
+### ASU Edugate!
+## 1. [what is the ASU edugate](#introduction)
+## 2. [how to see the courses](#Goal1)
 
